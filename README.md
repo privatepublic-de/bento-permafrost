@@ -55,7 +55,8 @@ Live, or keep a very quiet note sounding on the track.
 
 Needs firmware 1.7.7 or later.
 
-1. Copy `plugin.elf` to `/Plugins/privatepublic/permafrost/` on the microSD card. To get the file, build it (below).
+1. Copy `plugin.elf` to `/Plugins/privatepublic/permafrost/` on the microSD card. Get it from the
+   [releases](../../releases), where the zip already has these folders, or build it (below).
 2. Switch on **Plugins** in Global Settings and restart the Bento.
 3. For the Track FX: select the track on the Mixer, tap **Track FX**, choose Permafrost and tap **Load**.
 4. For the Live FX: on the X/Y screen (FX), tap the A or B effect button under the pad, choose Permafrost Live and tap
