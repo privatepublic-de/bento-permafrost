@@ -11,9 +11,9 @@ The input is analysed all the time into a memory of spectra. Fourteen half-octav
 snippet from that memory, at their own moment and length, and crossfade to another one. Random phases remove the
 attacks and leave the colour.
 
-**Status: 0.2.0, early.** Both run on a Bento with firmware 1.7.7. Permafrost takes about 3% CPU there, of the 5% a
-plugin may use. Permafrost Live should take about as much, which has not been measured on the device yet. Most
-testing on the device was done with single notes, not with full projects.
+**Status: 0.2.0, early.** Both run on a Bento with firmware 1.7.7. A plugin may use 5% of its CPU: Permafrost takes
+about 3% on average there, and Permafrost Live peaked at 4.7%, so the Bento may show "near limit". That is
+harmless: it only turns a plugin off after four blocks in a row over the limit.
 
 **Which one?** Firmware 1.7.7 mutes a multisample track, Track FX included, soon after its last note has ended. The
 Track FX then falls silent too, and fades in again with the next note. For sound that carries on, use Permafrost
